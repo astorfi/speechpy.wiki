@@ -4,7 +4,7 @@ The formula for converting Hertz to Mel is as follows:
 
 .. math::
 
-   Mel = 1127 x ln(1+\frac{f}{700})
+       Mel = 1127 x ln(1+\frac{f}{700})
 
 
 
