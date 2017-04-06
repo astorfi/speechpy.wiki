@@ -24,4 +24,6 @@ The high level representation of generating MFCCs is described below:
 6. The Discrete Fourier Transform must be performed to eliminate the correlation.
 7. Usually first 13 coefficients are used and the rest will be discarded(Just a common sense and no pushing!).
 
+By generating features we try to estimate a reliable estimation of the characteristics which are important. 
+
 
