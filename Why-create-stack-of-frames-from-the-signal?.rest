@@ -2,7 +2,9 @@ The audio signal is changing continuously so the overall and local changes may c
 
 The stacked frames form the new signal representation. The frames might have some overlap in the signal original domain. As an example if we use 20ms frames with overlapping of 10ms it means the first frame is formed from ``[0-20]ms`` of the signal and the second frame comes from ``[10-30]ms`` of the signal and so on. This overlapping ensures to capture the temporal information.
 
-It is usual to take 20-40 ms frames and this due to the stationary characteristics, i.e. the statistical similarity of different frames. Frames more than 40ms considered to lose the stationary characteristics and frames less than 20ms considered to not maintain enough temporal information for computing a reliable spectral estimate.
+It is usual to take 20-40 ms frames and this due to the stationary characteristics, i.e. the statistical similarity of different frames. Frames more than 40ms considered to lose the stationary characteristics and frames less than 20ms considered to not maintain enough temporal information for computing a reliable spectral estimate. The below figure extracted from `here`_ shows the overall procedure:
+
+.. _here: http://stackoverflow.com/questions/34672182/how-to-split-speech-data-on-frames-and-compute-mfcc
 
 .. figure:: https://github.com/astorfi/speech_feature_extraction/blob/master/images/stackframes.png
    :scale: 50 %
