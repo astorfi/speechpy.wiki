@@ -5,6 +5,7 @@ The stacked frames form the new signal representation. The frames might have som
 It is usual to take 20-40 ms frames and this due to the stationary characteristics, i.e. the statistical similarity of different frames. Frames more than 40ms considered to lose the stationary characteristics and frames less than 20ms considered to not maintain enough temporal information for computing a reliable spectral estimate.
 
 .. image:: https://github.com/astorfi/speech_feature_extraction/blob/master/images/stackframes.png
-   :alt: The stacking
+   :target: ../../_static/development/docs/lsst_logo.jpg
+   :alt: LSST Logo
 
 
