@@ -1,5 +1,5 @@
 ===== 
-Welcome to the speech_feature_extraction wiki!
+speech_feature_extraction
 ===== 
 
 
