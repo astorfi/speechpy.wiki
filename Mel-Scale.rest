@@ -1,5 +1,5 @@
 The Mel, named by Stevens, Volkmann, and Newman in 1937 [Stevens37]_, is a perception criterion for pitches which is claimed by audience to be heard from equal distances. 
-.. _[1]: 
+
 
 
 
