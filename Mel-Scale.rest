@@ -1,4 +1,4 @@
-The Mel, named by Stevens, Volkmann, and Newman $\sigma^0$ in 1937 [Stevens37]_, is a perception criterion for pitches which is claimed by audience to be heard from equal distances. The name Mel comes from ``melody`` to indicate the fact that scale is based on pitch comparisons [wiki_mel]_.
+The Mel, named by Stevens, Volkmann, and Newman in 1937 [Stevens37]_, is a perception criterion for pitches which is claimed by audience to be heard from equal distances. The name Mel comes from ``melody`` to indicate the fact that scale is based on pitch comparisons [wiki_mel]_.
 
 The formula for converting Hertz to Mel is as follows:
 
