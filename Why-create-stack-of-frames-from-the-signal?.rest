@@ -7,7 +7,6 @@ It is usual to take 20-40 ms frames and this due to the stationary characteristi
 .. figure:: https://github.com/astorfi/speech_feature_extraction/blob/master/images/stackframes.png
    :scale: 50 %
    :alt: map to buried treasure
-
    asdm;asdsadasd
 
 
