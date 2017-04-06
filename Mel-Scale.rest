@@ -1,0 +1,11 @@
+The Mel, named by Stevens, Volkmann, and Newman in 1937 [Stevens37]_, is a perception criterion for pitches which is claimed by audience to be heard from equal distances. 
+.. _[1]: 
+
+
+
+
+
+
+.. rubric:: References
+
+.. [Stevens37]  Stevens, Stanley Smith; Volkmann; John & Newman, Edwin B. (1937). "A scale for the measurement of the psychological magnitude pitch". Journal of the Acoustical Society of America. 8 (3): 185–190.
