@@ -6,7 +6,7 @@ It is usual to take 20-40 ms frames and this due to the stationary characteristi
 
 .. _here: http://stackoverflow.com/questions/34672182/how-to-split-speech-data-on-frames-and-compute-mfcc
 
-.. figure:: https://github.com/astorfi/speech_feature_extraction/blob/master/images/.png
+.. figure:: https://github.com/astorfi/speech_feature_extraction/blob/master/images/stackframes.png
    :scale: 50 %
    :alt: map to buried treasure
    
