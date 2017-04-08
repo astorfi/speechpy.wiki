@@ -6,16 +6,11 @@ The formula for converting Hertz to Mel is as follows:
 
        Mel = 1127 x ln(1+\\frac{f}{700})
 
+Obviously the reverse is as:
 
 .. math::
-   :nowrap:
 
-   \begin{eqnarray}
-      y    & = & ax^2 + bx + c \\
-      f(x) & = & x^2 + 2xy + y^2
-   \end{eqnarray}
-
-
+       f = 700 x ( exp(Mel/1127) - 1 )
 
 
 .. rubric:: References
